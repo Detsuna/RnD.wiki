@@ -6,6 +6,7 @@
                 <h4>Stuff</h4>
                 <ul>
                     <li><a href="./C%23.Stuff.FormatTest">FormatTest</a></li>
+                    <li><a href="./C%23.Stuff.RegexTest">RegexTest</a></li>
                 </ul>
             </li></ul>
         </li>

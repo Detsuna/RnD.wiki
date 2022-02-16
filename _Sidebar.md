@@ -5,6 +5,7 @@
             <ul><li>Stuff
                 <ul>
                     <li><a href="./C%23.Stuff.FormatTest">FormatTest</a></li>
+                    <li><a href="./C%23.Stuff.RegexTest">RegexTest</a></li>
                 </ul>
             </li></ul>
         </li>
