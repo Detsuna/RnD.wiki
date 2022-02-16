@@ -10,7 +10,7 @@
             <ul><details>
                 <summary>Stuff</summary>
                 <ul>
-                    <li><a href="./C#/Stuff/FormatTest.md">FormatTest</a></li>
+                    <li><a href="./C#.FormatTest">FormatTest</a></li>
                 </ul>
             </details></ul>
         </details></ul>
@@ -19,7 +19,7 @@
             <ul><details>
                 <summary>Stuff</summary>
                 <ul>
-                    <li><a href="./Python/Stuff/Trampoline.md">Trampoline</a></li>
+                    <li><a href="./Python.Trampoline">Trampoline</a></li>
                 </ul>
             </details></ul>
         </details></ul>
