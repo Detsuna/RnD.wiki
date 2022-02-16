@@ -1,5 +1,4 @@
 <body>
-    <h1>Trampoline</h1>
     <p>⚠️ Not thread safe as it uses a class variable to detemine stacking status</p>
     <p>* as in : if the current call was from another instance of <code>Trampoline</code></p>
     <p>"Bounces" calls off the call stack</p>
