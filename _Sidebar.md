@@ -13,6 +13,7 @@
             <ul><li>
                 Stuff
                 <ul>
+                    <li><a href="./Python.Stuff.GeneralizedContinuedFractions">GeneralizedContinuedFractions</a></li>
                     <li><a href="./Python.Stuff.Trampoline">Trampoline</a></li>
                 </ul>
             </li></ul>
