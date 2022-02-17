@@ -1,5 +1,5 @@
 RSA en/de-cryption is "cyclic".  
-Thus it suffices to simply foward calls with a diffent key.
+Thus it suffices to simply foward calls with the relevant key.
 ```python
 def EnCrypt(self, p) : return self.Crypt(m=p, key=self.Exponent)
 def DeCrypt(self, c) : return self.Crypt(m=c, key=self.D)
@@ -15,8 +15,10 @@ def Crypt(self, m, key) : return m**key % self.Modulus
 ```python
 with RSA(13, 7, 5) as rsa : 
     message = b"HELLO WORLD"
+
     message = bytearray([rsa.EnCrypt(m) for m in message])
     print(message)
+
     message = bytearray([rsa.DeCrypt(m) for m in message])
     print(message)
 ```
@@ -49,6 +51,7 @@ with RSA(61, 53, 17) as rsa :
     message = [rsa.EnCrypt(m) for m in message]
     message = b"".join([m.to_bytes(bytez, "big") for m in message])
     print(message)
+
     message = [int.from_bytes(message[i:i+bytez], "big") for i in range(0, len(message), bytez)]
     message = [rsa.DeCrypt(m) for m in message]
     message = "".join(["{0:0>{1}b}".format(m, bitz) for m in message])
