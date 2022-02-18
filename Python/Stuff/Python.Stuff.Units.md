@@ -1,8 +1,8 @@
 Simple number formatters. 
 <br>
 
-##### ExponentNotation
-<table>
+
+<table><caption><h5>ExponentNotation</h5></caption>
 <tr><th scope="col">Sample</th><th scope="col">Output</th></tr>
 <tr><td>
 
@@ -25,7 +25,7 @@ ExponentNotation(Engineering): 20.083e33
 </td></tr>
 </table>
 
-<table>
+<table><caption><h5>ReadableSize</h5></caption>
 <tr><th scope="col">Sample</th><th scope="col">Output</th></tr>
 <tr><td>
 

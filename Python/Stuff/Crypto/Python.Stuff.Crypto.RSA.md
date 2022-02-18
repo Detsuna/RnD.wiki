@@ -7,8 +7,7 @@ def Crypt(self, m, key) : return m**key % self.Modulus
 ```
 <br/>
 
-##### RSA(13, 7, 5)
-<table>
+<table><caption><h5>RSA(13, 7, 5)</h5></caption>
 <tr><th scope="col">Sample</th><th scope="col">Output</th></tr>
 <tr><td>
 
@@ -35,8 +34,7 @@ But must be uppercase. (`Z` is 90)
 </td></tr>
 </table>
 
-##### RSA(61, 53, 17)
-<table>
+<table><caption><h5>RSA(61, 53, 17)</h5></caption>
 <tr><th scope="col">Sample</th><th scope="col">Output</th></tr>
 <tr><td>
 
