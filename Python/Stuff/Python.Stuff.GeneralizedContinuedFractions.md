@@ -41,6 +41,9 @@ ln(1/3): -1.09861228866810969139524523692252570464749055782274945173469433363749
 4√4: 1.414213562373095048801688724209698078569671875,  4√256: 3.999999999999999999999999999999999999999999999
 5√5: 1.379729661461214832390063464216017692855649877, 5√3125: 4.999999999999999999999999999999999999999999999
 ```
+\* 1) Ouput is _still_ individual digits. 2) Digit generation is "inifinite".  
+\** So "rounding errors" **_is/are_** natural/expected.  
+<br>
 
 The `Stringify` intermediary class deals with terms "that converge late"
 As seen below, some of the terms need to "overflow" to the previous digit
