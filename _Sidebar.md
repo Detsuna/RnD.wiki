@@ -8,11 +8,13 @@
         </li>
         <li>Python<ul>
             <li>Stuff<ul>
-                <li><a href="./Python.Stuff.GeneralizedContinuedFractions">GeneralizedContinuedFractions</a></li>
-                <li><a href="./Python.Stuff.Trampoline">Trampoline</a></li>
                 <li>Crypto<ul>
                     <li><a href="./Python.Stuff.Crypto.RSA">RSA</a></li>
                 </ul></li>
+                <li><a href="./Python.Stuff.GeneralizedContinuedFractions">GeneralizedContinuedFractions</a></li>
+                <li><a href="./Python.Stuff.TimeZones">TimeZones</a></li>
+                <li><a href="./Python.Stuff.Trampoline">Trampoline</a></li>
+                <li><a href="./Python.Stuff.Units">Units</a></li>
             </ul></li></ul>
         </li>
     </ul>
