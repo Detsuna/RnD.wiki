@@ -4,10 +4,9 @@ So that no need to install pytz.
 
 Sample
 ```python
-if __name__ == "__main__" : 
-    epoch = datetime.datetime(1970,1,1).replace(tzinfo=UTC())
-    print(f"epoch:     {epoch.isoformat()}")
-    print(f"localised: {epoch.astimezone(Local()).isoformat()}")
+epoch = datetime.datetime(1970,1,1).replace(tzinfo=UTC())
+print(f"epoch:     {epoch.isoformat()}")
+print(f"localised: {epoch.astimezone(Local()).isoformat()}")
 ```
 <br>
 
