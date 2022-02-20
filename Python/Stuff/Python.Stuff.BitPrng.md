@@ -1,4 +1,5 @@
-Pseudo Random Number Generator
+Pseudo Random Number Generator.  
+Has "perfect" distibution (see [this section](#range-of-bitprngx--2%E2%81%BF))
 <br>
 
 
