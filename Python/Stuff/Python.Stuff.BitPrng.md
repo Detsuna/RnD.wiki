@@ -330,8 +330,8 @@ hex:[5d217...0618e], float:[0.182]
 <tr><th scope="col">Sample/Test</th><th scope="col">Output</th></tr>
 <tr><td>
 
-Range of BitPrng(x) is 2ⁿ (0 and 2ⁿ-1 **_inclusive_**)
-⚠️ Unconfirmed past 20-bits as chain cycling values of values becomes slow...
+Range of BitPrng(**_n_**) is 2<b><i>ⁿ</i></b>. (**_including_** 0 and 2ⁿ-1).  
+⚠️ Unconfirmed past 20-bits since following the chain starts to slow down significantly...
 ```python
 for bitz in range(1, 21) : 
     prng = BitPrng(bitz)
