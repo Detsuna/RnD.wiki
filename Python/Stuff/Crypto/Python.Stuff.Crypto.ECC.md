@@ -11,7 +11,7 @@ Test/Samples below are mainly to show/check the cyclic properties of `EllipticCu
 <tr><th scope="col">Sample</th><td>
 
 ```python
-with Weierstrass(17, 0, 7, Point(15, 13), Order=18) as curve : 
+with Weierstrass(17, 0, 7, EllipticCurve.Point(15, 13), Order=18) as curve : 
     actual = curve.G
     for _ in range(100 - 1) : actual += curve.G
     print(f"[{curve}] => expected:{curve.G*100}, actual:{actual}, compression:{curve.DecompressPoint(curve.CompressPoint(curve.G))}")
@@ -35,7 +35,7 @@ with Montgomery(11, 5, 7) as curve :
 
     n = 0
     for point in points : 
-        if point==Point.O : continue
+        if point==EllipticCurve.Point.O : continue
         m = len(set([i*point for i in range(curve.Order)]))
         if m>n : 
             n = m
@@ -66,7 +66,7 @@ with TwistedEdwards(13, 10, 6) as curve :
 
     n = 0
     for point in points : 
-        if point==Point.O : continue
+        if point==EllipticCurve.Point.O : continue
         m = len(set([i*point for i in range(curve.Order)]))
         if m>n : 
             n = m
