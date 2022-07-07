@@ -12,7 +12,7 @@
                     <li><a href="./Python.Stuff.Crypto.ECC">ECC</a></li>
                     <li><a href="./Python.Stuff.Crypto.RSA">RSA</a></li>
                 </ul></li>
-                <li><h4>Math</h4><ul>
+                <li>Math<ul>
                     <li><a href="./Python.Stuff.Math.Polynomial">Polynomial</a></li>
                 </ul></li>
                 <li><a href="./Python.Stuff.BitPrng">BitPrng</a></li>
