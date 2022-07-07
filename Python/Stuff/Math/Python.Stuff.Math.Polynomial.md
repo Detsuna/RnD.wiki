@@ -80,7 +80,4 @@ print(f"a/b=[{qb}, {rb}], a/c=[{qc}, {rc}]")
 a/b=[x, -y²], a/c=[x²y⁻¹ -y, 0]
 ``` 
 </td></tr>
-
-
-</td></tr>
 </table>
