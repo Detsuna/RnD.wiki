@@ -12,6 +12,9 @@
                     <li><a href="./Python.Stuff.Crypto.ECC">ECC</a></li>
                     <li><a href="./Python.Stuff.Crypto.RSA">RSA</a></li>
                 </ul></li>
+                <li><h4>Math</h4><ul>
+                    <li><a href="./Python.Stuff.Math.Polynomial">Polynomial</a></li>
+                </ul></li>
                 <li><a href="./Python.Stuff.BitPrng">BitPrng</a></li>
                 <li><a href="./Python.Stuff.GeneralizedContinuedFractions">GeneralizedContinuedFractions</a></li>
                 <li><a href="./Python.Stuff.TimeZones">TimeZones</a></li>
